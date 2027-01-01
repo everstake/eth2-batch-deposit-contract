@@ -19,7 +19,7 @@
     "viem": "^2.30.0"
   },
   "dependencies": {
-    "bn.js": "^5.2.2"
+    "bn.js": "^5.2.5"
   },
   "pnpm": {
     "overrides": {
